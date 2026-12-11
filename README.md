@@ -1,8 +1,8 @@
 # Click Bait — FPGA VGA Fishing Game
 
-**A three-tier fishing game implemented in Verilog on the Terasic DE1-SoC (Cyclone V), with 640 × 480 VGA output.**
+**A fishing game coded in Verilog on the DE1-SoC board.**
 
-The player steers a fishing hook, reels in randomly selected fish and starfish, avoids moving underwater bombs, earns points to unlock deeper oceans and larger boats, and ultimately retrieves a treasure chest. The game includes a title screen, health/lives system, Game Over sequence, and victory screen.
+The player steers a fishing hook, reels in randomly generated fish and starfish, avoids moving underwater bombs, earns points to unlock deeper oceans and larger boats, and searches for a treasure chest on the sea floor. The game includes a title screen, health/lives system, Game Over sequence, and victory screen.
 
 > **Course report:** The graded technical report belongs in this repository's **GitHub Wiki**, not as a DOCX or PDF attachment. See the `wiki_pages/` directory for ready-to-publish Markdown. **Those files do not automatically appear in the Wiki just because they are in the repository.**
 
