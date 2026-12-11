@@ -14,7 +14,7 @@ Add photos of the FPGA and VGA gameplay to `media/` and link them from the Wiki.
 
 ## Hardware and tools
 
-- Terasic DE1-SoC board with Cyclone V `5CSEMA5F31C6`
+- DE1-SoC board with Cyclone V `5CSEMA5F31C6`
 - 50 MHz board clock (`CLOCK_50`)
 - VGA display and connection
 - Intel Quartus Prime Lite 23.1std.1 (version used in the saved project)
@@ -30,7 +30,6 @@ Add photos of the FPGA and VGA gameplay to `media/` and link them from the Wiki.
 | `KEY[0]` | Steer hook right |
 | `SW[8]` | Reset when ON |
 
-The DE1-SoC pushbuttons are active-low. On the final ocean level, horizontal steering is also available at the seafloor so the player can align with the treasure chest.
 
 ## Repository structure
 
@@ -66,11 +65,10 @@ media/                         Add real game screenshots here
 
 1. Open `click_bait.qpf` in Quartus Prime Lite.
 2. Confirm the device is `5CSEMA5F31C6`, top-level entity is `click_bait`, and all `.v` files listed by `click_bait.qsf` are present.
-3. Run **Processing → Start Compilation** (a fresh compilation is recommended).
+3. Run **Processing → Start Compilation**.
 4. Connect the DE1-SoC board and VGA display; program the newly built `output_files/click_bait.sof` through Quartus Programmer.
 5. Reset with `SW[8]`; follow the title-screen prompt to begin.
 
-The repository deliberately excludes bulky Quartus temporary build databases. Quartus regenerates them during compilation.
 
 ## Verify source structure
 
@@ -78,8 +76,6 @@ The repository deliberately excludes bulky Quartus temporary build databases. Qu
 python verify_sources.py
 python verify_treasure_integration.py
 ```
-
-The included source checks passed **50/50** and **53/53** when this package was prepared. These are *static checks*, not an HDL simulation or timing-closure proof.
 
 ## Snapshot results and limitations
 
@@ -89,6 +85,3 @@ The included Quartus fitter report (December 9, 2026) reports successful fit, **
 
 The team should document every borrowed element and any AI assistance as required by the course. See `wiki_pages/Credits-and-Citations.md` for a source-attribution table, reference links, and code line-link examples. This package does not invent authors or claim a source was copied without evidence.
 
-## License
-
-No license has been selected. Add one only if the team agrees on redistribution terms and confirms rights to all incorporated material.
