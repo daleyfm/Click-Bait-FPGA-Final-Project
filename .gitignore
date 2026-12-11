@@ -1,0 +1,24 @@
+# Quartus temporary / machine-generated working files
+db/
+incremental_db/
+output_files/
+.qsys_edit/
+*.qws
+*.sof
+*.pof
+*.rpt
+*.jdi
+*.smsg
+*.qmsg
+*.rdb
+*.cdb
+*.hdb
+*.logdb
+*.bak
+*.swp
+__pycache__/
+*.pyc
+
+# Curated static report snapshots under reports/ are intentionally committed
+!reports/
+!reports/*.rpt

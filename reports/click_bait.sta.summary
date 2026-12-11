@@ -1,0 +1,85 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -8.910
+TNS   : -6841.043
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.316
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'CLOCK_50'
+Slack : -1.984
+TNS   : -1644.258
+
+Type  : Slow 1100mV 85C Model Removal 'CLOCK_50'
+Slack : 1.133
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -812.014
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -9.207
+TNS   : -6569.505
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.296
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'CLOCK_50'
+Slack : -1.890
+TNS   : -1545.549
+
+Type  : Slow 1100mV 0C Model Removal 'CLOCK_50'
+Slack : 1.109
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -737.546
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -4.367
+TNS   : -3715.274
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.178
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'CLOCK_50'
+Slack : -0.953
+TNS   : -647.648
+
+Type  : Fast 1100mV 85C Model Removal 'CLOCK_50'
+Slack : 0.592
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -528.105
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -4.006
+TNS   : -3192.912
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.168
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'CLOCK_50'
+Slack : -0.743
+TNS   : -473.005
+
+Type  : Fast 1100mV 0C Model Removal 'CLOCK_50'
+Slack : 0.553
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.432
+TNS   : -640.726
+
+------------------------------------------------------------
