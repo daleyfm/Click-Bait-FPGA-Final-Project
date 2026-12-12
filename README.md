@@ -68,12 +68,6 @@ media/                         Add real game screenshots here
 5. Reset with `SW[8]`; follow the title-screen prompt to begin.
 
 
-## Verify source structure
-
-```bash
-python verify_sources.py
-python verify_treasure_integration.py
-```
 
 ## Snapshot results and limitations
 
