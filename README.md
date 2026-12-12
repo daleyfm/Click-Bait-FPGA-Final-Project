@@ -73,7 +73,4 @@ media/                         Add real game screenshots here
 
 The included Quartus fitter report (December 9, 2026) reports successful fit, **5,217 / 32,070 ALMs (16%)**, **1,264 registers**, **0 block RAM bits**, and **2 DSP blocks**. The accompanying timing report has negative setup slack, so **timing closure is not established**. The stored compiled image and reports may not reflect subsequent source changes, including a newer `collision_detector.v`; compile afresh before claiming final implementation metrics. More detail is in the Wiki.
 
-## Sources and attribution
-
-The team should document every borrowed element and any AI assistance as required by the course. See `wiki_pages/Credits-and-Citations.md` for a source-attribution table, reference links, and code line-link examples. This package does not invent authors or claim a source was copied without evidence.
 
