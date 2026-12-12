@@ -8,7 +8,7 @@ The player steers a fishing hook, reels in randomly generated fish and starfish,
 
 ## Demo
 
-**YouTube demo:** [ADD THE REAL YOUTUBE DEMO URL HERE]
+**YouTube demo:** https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ 
 
 Add photos of the FPGA and VGA gameplay to `media/` and link them from the Wiki.
 
