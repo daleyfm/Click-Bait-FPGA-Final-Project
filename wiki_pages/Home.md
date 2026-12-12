@@ -186,16 +186,34 @@ The repository includes archived reports from an Intel Quartus Prime Lite 23.1st
 
 **Timing limitation:** The archived TimeQuest report lists negative setup slack, including **−8.910 ns** for one slow 85 °C model. Therefore, **successful fitting does not establish timing closure**. Timing paths should be reviewed and optimized, especially complex arithmetic / rendering selections, and the design must be compiled and analyzed again before final timing claims.
 
-**Revision limitation:** `collision_detector.v` in the supplied ZIP is timestamped after the archived Quartus build. The fitter metrics are evidence for the saved compilation, **not guaranteed measurements of the precise current source revision**.
-
 ### Functional demonstration and screenshots
 
-**YouTube demonstration:** [REPLACE WITH ACTUAL YOUTUBE VIDEO LINK]  
-**Board and display photographs:** [ADD ACTUAL PHOTOS]  
-**Gameplay screenshots:** 
+**YouTube demonstration:** [Click Bait gameplay short](https://youtube.com/shorts/56eHFcHQ5kc?si=NZ7TGlVfvKNJd1sZ)
 
+**Gameplay screenshots:**
 
-The performance table, test scenarios and evidence checklist appear on [[Testing-and-Results|Testing and Results]].
+![Start screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Start_Screen.png)
+**Figure 1. Click Bait start screen**
+
+![First ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/First%20Level.jpeg)
+
+**Figure 2. First level/depth**
+
+![Second ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Second%20Level.jpeg)
+
+**Figure 3. Second level/depth**
+
+![Third ocean gameplay](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Third%20Level.jpeg)
+
+**Figure 4. Third level/depth**
+
+![Victory screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Win%20Screen.jpeg)
+
+**Figure 5. Click Bait win screen**
+
+![Game over screen](https://raw.githubusercontent.com/daleyfm/Click-Bait-FPGA-Final-Project/main/media/Game%20Over%20Screen.jpeg)
+
+**Figure 7. Click Bait game over screen**
 
 ## 5. Challenges, improvements and extension opportunities
 
