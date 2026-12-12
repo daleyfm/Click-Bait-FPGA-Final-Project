@@ -10,5 +10,3 @@ Return to [[Home|Final Report]].
 
 **Development assistance:** 
 AI helped a lot when it came to efficiency and in depth explanations and examples on how complex elements should work. Most of the drawing coordinates used to create ranges that tell the VGA which pixels to give specified color to were given by AI. We decided this was the most efficient and best way to do this since finding our own range of pixels for every object in our game would take an enormous amount of time. AI also helped us understand and implement complex elements of the game that we were unable to figure out ourselves. Such elements included, first understanding how to draw to the VGA, collision logic and a scrollable visible screen. We also used AI to help debug our verilog throughout the coding process, this is what also helped us a lot when it came to efficiency in making our game.
-
-**Other borrowed visuals or code:** [List any images, fonts, code templates, or artwork taken from other creators; provide license and links.]
